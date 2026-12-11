@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- All model calls go through the single streaming route `src/routes/api/assist.ts`; prompts live in `src/lib/assistant.server.ts`. Why: keeps the key and prompts server-side with one place to change model behaviour.
+- The route returns a plain-text stream of output deltas; the client reads it with `streamAssist` in `src/hooks/use-ai-stream.ts`. Why: progressive output without a client SSE parser.
+- Tool pages are thin route files that pass a field config to `ToolWorkspace`. Why: one shared input/output layout for every AI tool.
+- No database, auth or client persistence of AI results. Why: the owner wants a lightweight app.
