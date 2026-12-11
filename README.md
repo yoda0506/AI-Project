@@ -1,80 +1,79 @@
-# Workday Copilot
+# AI Workplace Productivity Assistant
 
-Build a modern, responsive web application called AI Workplace Productivity Assistant that helps professionals automate workplace tasks using AI.
+## Overview
+AI Workplace Productivity Assistant is a modern web application designed to help professionals improve productivity by using AI to automate everyday workplace tasks.
 
-The application should include:
+The application provides an easy-to-use dashboard with AI-powered tools for email generation, meeting summaries, task planning, research and workplace assistance.
 
-Smart Email Generator
+## Features
 
-Meeting Notes Summarizer
+### 1. Smart Email Generator
+- Generate professional emails.
+- Choose between Formal, Friendly and Persuasive tones.
+- Create personalised email drafts.
 
-AI Task Planner
+### 2. Meeting Notes Summarizer
+- Summarise lengthy meeting notes.
+- Extract important decisions.
+- Identify action items and deadlines.
 
-AI Research Assistant
+### 3. AI Task Planner
+- Generate daily and weekly schedules.
+- Organise and prioritise tasks.
+- Improve time management and productivity.
 
-AI Chatbot Interface
+### 4. AI Research Assistant
+- Summarise topics and information.
+- Provide useful insights.
+- Generate recommendations.
 
-Requirements:
+### 5. AI Chatbot
+- Interactive AI workplace assistant.
+- Answer workplace-related questions.
+- Assist with everyday productivity tasks.
 
-Modern dashboard UI
+## Design and User Interface
+- Modern SaaS-style dashboard.
+- Clean and professional appearance.
+- Light grey and dark colour scheme.
+- Sidebar navigation.
+- Responsive desktop and mobile layouts.
+- Interactive buttons and navigation.
+- Smooth hover effects and colour transitions.
+- Editable and copyable AI-generated responses.
 
-Sidebar navigation
+## Technology
+- Frontend-only application.
+- Built using Lovable.
+- AI functionality through supported AI integrations.
+- No custom backend or database required.
 
-Responsive design
+## Responsible AI
+AI-generated responses should always be reviewed before being used.
 
-Structured AI prompts
+Users should:
+- Verify important information.
+- Review AI-generated recommendations.
+- Avoid sharing confidential information.
+- Apply human judgement when making decisions.
 
-Editable AI outputs
+## Project Objectives
+- Improve workplace productivity.
+- Demonstrate practical AI applications.
+- Apply effective prompt engineering.
+- Automate common workplace tasks.
+- Promote responsible AI usage.
 
-Responsible AI disclaimer
+## Future Improvements
+- Additional AI-powered tools.
+- Exporting generated content.
+- Improved task management.
+- Additional customisation options.
+- Expanded AI integrations.
 
-The design should be clean, modern, and professional, similar to a SaaS platform.Smart Email Generator
+## Author
+Sneha Kurian
+GitHub: 'https://task-tide-copilot.lovable.app/'
 
-Generate professional emails.
-
-Support multiple tones (Formal, Friendly, Persuasive).
-
-Meeting Notes Summarizer
-
-Summarize lengthy meeting notes.
-
-Extract action items, decisions, and deadlines.
-
-AI Task Planner / Scheduler
-
-Generate daily or weekly schedules.
-
-Prioritise tasks effectively.
-
-AI Research Assistant
-
-Summarise topics or articles.
-
-Provide insights and recommendations.
-
-AI Chatbot Interface
-
-Interactive AI workplace assistant.
-
-Respond to user prompts.
-
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/7aac3664-7c20-4439-aa22-a110333fb353).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+## License
+This project was developed for educational purposes.
